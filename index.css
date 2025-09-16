@@ -1,0 +1,433 @@
+.wrapper{
+    width: 100%;
+    height: 550px;
+    background-image: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), url('images/Rectangle\ 1.jpg');
+    background-repeat: no-repeat;
+    background-position:left 66% bottom 30%;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+.navbar li.nav-item{
+    position: relative;
+}
+.navbar li.nav-item:hover .submenu{
+    visibility: visible;
+    opacity: 1;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+   
+}
+.navbar li.nav-item .nav-link{
+    color: #000;
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 700;
+    padding-inline:20px;
+}
+.navbar li.nav-item .nav-link:hover{
+    color: #444;
+}
+.navbar .nav-item .submenu{
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+    position: absolute;
+    width: 150px;
+    top: 100%;
+    left: 0;
+    transition:0.3s;
+    visibility: hidden;
+    opacity: 0;
+    background-color: #fff;
+    border-radius: 8px;
+}
+.navbar .nav-item .submenu a{
+    color: #444;
+    text-decoration: none;
+    display:block;
+    line-height: 2.3rem;
+    padding: 0 20px;
+    white-space: nowrap;
+}
+.navbar .nav-item .submenu a:hover{
+    color: #fff;
+
+    background-image: linear-gradient(#F84646 0% , #f39191 50%);
+}
+button.navbar-toggler{
+    border: none;
+    outline: none;
+}
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+    box-shadow:none;
+}
+button.btn-outline-success{
+    padding: 10px 20px;
+    border-radius: 5px;
+    background: #F84646;
+    color: #FFF;
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 700;
+    border: none;
+    outline: none;
+}
+button.btn-outline-success:hover{
+    color: #F84646;
+    background-color: #fff;
+    outline: 1px solid #F84646;
+}
+section .aside-1 h2{
+    color: #000;
+    font-family: Manrope;
+    font-size: 42px;
+    font-weight: 800;
+}
+section div.aside-1 p{
+    font-family: Manrope;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+section div.aside-1 form {
+    width: 300px;
+    border-radius: 8px;
+    background: #FFF;
+    height: 59.853px;
+    padding: 5px 10px;
+}
+section div.aside-1 form input , section div.aside-1 form button{
+    border: none;
+    outline: none;
+}
+section div.aside-1 form input{
+    width: 194.193px;
+}
+section div.aside-1 form input::placeholder{
+    color: rgba(0, 0, 0, 0.40);
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+section div.aside-1 form button{
+    border-radius: 8px;
+    color: #FFF;
+    font-family: Manrope;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.2px;
+    background: #F84646;
+    width: 90.757px;
+    height: 50.014px;
+    transition: all 0.2s ease-in-out;
+}
+.aside-1 form button:hover{
+    color: #F84646;
+    background-color: #fff;
+    border: 1px solid #F84646;
+}
+section div.aside-2 h2{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 800;
+}
+section div.aside-2 p{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+    margin-top: 18px;
+}
+.text-svg h2{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+    height: 35px;
+}
+.text-svg p{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+}
+.container-section{
+    background: url('images/image\ 1.png') 50%;
+    background-color: #F84646;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.container-section h2{
+    color:#FFF;
+    text-align: center;
+    font-feature-settings: 'liga' off;
+    font-family: Manrope;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 47px;
+}
+.container-section .text-p{
+    color: #FFF;
+    text-align: center;
+    font-feature-settings: 'liga' off;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+    margin-bottom: 50px;
+}
+.container-section .row p:first-of-type{
+    color: #FFF;
+    font-feature-settings: 'liga' off;
+    font-family: Manrope;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    width: 183px;
+    height: 41px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    margin: 0;
+}
+.beta-Banner span{
+    width: 25px;
+    height: 25px;
+    color: #fff;
+    border:2px solid #fff ;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    margin-inline: 15px;
+}
+.beta-Banner span i{
+    font-size: 1.1rem;
+    position: relative;
+    left: -9px;
+    top:-14px;
+}
+.fill-image{
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+}
+.biography-text h2 , .biography-text-2 h2{
+    color: #2E2E2E;
+    font-family: Manrope;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 41.5px;
+}
+.biography-text p , .biography-text-2 p{
+    color: #808080;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28.5px;
+    text-align: justify;
+}
+.biography-text .btn , .biography-text-2 .btn{
+    display: flex;
+    color: #fff;
+    width: 338px;
+    padding: 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+    background: #F84646;
+    width: 100%;
+    transition: all 0.2s ease-in-out;
+}
+.biography-text .btn:hover , .biography-text-2 .btn:hover{
+    color: #F84646;
+    background-color: #fff;
+    border: 1px solid #F84646;
+}
+.fill-image-2{
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+}
+section.back{
+    background: #F4F5F7;
+}
+.back h2{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 41.5px;
+}
+.back p{
+    color: var(--text-gray-900, #18191F);
+    text-align: center;
+    font-feature-settings: 'salt' on, 'liga' off;
+    font-family: Manrope;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+}
+section .item {
+    text-align: center;
+    width: 135px;
+    padding: 10px;
+    height: 90px;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0px 30px 40px 0px rgba(212, 217, 232, 0.20);
+    position: relative;
+    transition: all 0.2s ease-in-out;
+}
+section .item img , .item .item-last-child{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    white-space: nowrap;
+}
+.item-last-child span{
+    color: #F84646;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 32px;
+}
+section .item:hover{
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+.biography-text-3 h2{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 32px;
+}
+.biography-text-3 p{
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+}
+.biography-text-3 .btn{
+    display: inline-flex;
+    color: #fff;
+    padding: 15px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 8px;
+    background: #F84646;
+    transition: all 0.2s ease-in-out;
+}
+.biography-text-3 .btn:hover{
+    color: #F84646;
+    background-color: #fff;
+    border: 1px solid #F84646;
+}
+.footer{
+    background-color: #F8464A;
+}
+.footer * h2{
+    color:#FFF;
+    font-variant-numeric: lining-nums proportional-nums;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 70px;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: #E6E6E6;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 50px; 
+    transition: all 0.2s ease-in-out;
+}
+.footer ul li a:hover{
+    color: #ccc;
+}
+.footer ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.footer .icon-footer a{
+    text-decoration: none;
+    padding-inline: 8px;
+}
+.footer p{
+    color: #FFF;
+    font-family: Inter;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+}
+@media screen and (min-width : 768px){
+    .wrapper{
+        background-image:url('images/Rectangle\ 1.jpg');
+        background-position:bottom 70% left 30%;
+        background-size:cover;
+    }
+    .aside-1 h2{
+        width:480px;
+        font-size: 56px;
+        line-height: 73.5px;
+    }
+    .aside-1 p{
+        width: 400px;
+        color: #000;
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 0.2px;
+    }
+    .aside-1 form{
+        width: 422px;
+        height: 73px;
+    }
+    .biography-text .btn , .biography-text-2 .btn{
+        width: 160px;
+    }
+    .biography-text h2 , .biography-text-2 h2{
+        font-size: 40px;
+    }
+}
